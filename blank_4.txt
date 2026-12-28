@@ -1,1 +1,105 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK GAMING PRO</title>
+<style>
+* {box-sizing:border-box}
+body {
+ margin:0;
+ padding:20px;
+ background:linear-gradient(140deg,#050515,#171044,#080820);
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header {
+ padding:25px 5px;
+}
+.logo {
+ font-size:42px;
+ font-weight:bold;
+ color:#ff3030;
+ text-shadow:0 0 15px red,0 0 25px blue;
+}
+.card {
+ background:#17172e;
+ border:2px solid #4136a0;
+ border-radius:22px;
+ padding:22px;
+ margin:20px auto;
+ max-width:500px;
+ box-shadow:0 0 20px #3030a0;
+}
+h2 {color:#48dfff}
+.fire {font-size:55px}
+button {
+ background:linear-gradient(90deg,#ff2020,#673cff);
+ color:white;
+ border:0;
+ padding:16px 22px;
+ border-radius:14px;
+ font-size:17px;
+ font-weight:bold;
+ margin:12px 0;
+ width:100%;
+}
+button:active {transform:scale(.96)}
+.video {
+ background:#090916;
+ border-radius:15px;
+ padding:20px;
+ margin-top:20px;
+}
+a {text-decoration:none}
+footer {
+ color:#aaa;
+ padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="fire">🔥</div>
+<div class="logo">AK GAMING</div>
+<p>⚡ WELCOME TO MY GAMING WORLD ⚡</p>
+</header>
+
+<div class="card">
+<h2>🎮 WELCOME GAMERS</h2>
+<p>Welcome to AK GAMING!</p>
+<p>🔥 Free Fire Gaming Videos 🔥</p>
+
+<a href="https://youtube.com/@ak_gamer9584">
+<button>▶ SUBSCRIBE NOW</button>
+</a>
+</div>
+
+<div class="card">
+<h2>🔥 MY YOUTUBE SHORTS</h2>
+
+<div class="video">
+<div style="font-size:55px">🎮🔥</div>
+<h3>AK GAMING SHORTS</h3>
+<p>Watch My Latest Gaming Video</p>
+<a href="https://youtube.com/shorts/O6PL20a-TFU"
+target="_blank">
+<button>▶ WATCH VIDEO</button>
+</a>
+</div>
+
+<a href="https://youtube.com/@ak_gamer9584/videos">
+<button>▶ ALL GAMING VIDEOS</button>
+</a>
+</div>
+
+<footer>
+🔥 THANKS FOR VISITING 🔥
+<p>© AK GAMING</p>
+</footer>
+
+</body>
+</html>
